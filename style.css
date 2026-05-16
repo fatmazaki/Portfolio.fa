@@ -1,0 +1,282 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    overflow-x: hidden;
+}
+
+
+/*start header*/
+header{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    background-color: transparent;
+    position: fixed;
+    z-index: 999;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    background-color:transparent;
+    align-items: center;
+    text-decoration: none;
+    padding-top: 30px;
+}    
+
+
+header h1{
+    color: white;
+    filter: drop-shadow(0 0 10px #AED2FF);
+}
+ul{
+    display: flex;
+}
+ul li{
+    margin-left:18px ;
+    list-style: none;
+    position: relative;
+    font-weight: bold;
+    color: blue;
+}
+ul li::after{
+    content: "";
+    background-color: #0F4C75;
+    top: 30px;
+    left: 0px;
+    width: 0;
+    height: 5px;
+    position: absolute;
+}
+ul li:hover::after{
+    transition: 0.5s;
+    width: 100%;
+}
+ul li:hover{
+    cursor: pointer;
+    color:#71d7ff;
+}
+a:link{
+    text-decoration: none;
+}
+ul li a{
+    text-decoration: none;
+    
+}
+
+@media (max-width: 1024px){
+    header ul{
+        flex-direction: column;
+    }
+}
+
+/*end header*/
+
+/*start home*/
+section#home{
+    background-color: black;
+    width: 100%;
+    margin: auto;
+    height: 100vh;
+}
+
+.title button{
+    display: block;
+    filter: drop-shadow(0 0 10px #fffdef);
+}
+b{
+    color: #BBE1FA;
+}
+.start{
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 200px 0px ;
+}
+.start img{
+    width: 380px;
+    height: 390px;
+    border-radius: 9000px;
+    filter: drop-shadow(1px 1px 20px #AED2FF);
+}
+@media(max-width:1024px){
+    .start{
+        flex-direction: column;
+    }
+    .start img{
+        width: 280px;
+        height: 290px;
+        border-radius: 999px;
+        margin-top: 80px;
+    }
+}
+/*end home*/
+
+/*start about*/
+#about{
+    width: 85%;
+    margin: auto;
+}
+.about-container {
+    background-color: #112D4E;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    min-width: 400px;
+    padding: 70px 20px;
+    margin: 5px;
+    color: white;
+    position: relative;
+  }
+  .about-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -50px;
+  }
+  #about h2{
+    color: #71d7ff;
+    }
+    #about h3{
+        filter: drop-shadow(0 0 10px #91dfe4);
+    }
+#about h1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    color: #112D4E;
+    margin-top: 30px;
+}
+/*#about h2{
+color: #0F4C75;
+}
+#about h3{
+    filter: drop-shadow(0 0 10px #91dfe4);
+}*/
+.skills{
+    width: 85%;
+    margin: auto;
+    align-items: center;
+}
+.skills img{
+    display: inline;
+    justify-content: space-between;
+    margin:40px 20px;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.577);
+    border-radius: 1000px;
+    filter: drop-shadow(0 0 10px rgb(91, 155, 235));
+}
+
+@media(max-width: 1024px){
+    .about-container{
+        min-width: 280px;
+    }
+}
+/*end about*/
+
+/*start project*/
+.projects h1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    color: #112D4E;
+}
+.projects{
+    display: flex;
+    justify-content: space-between;
+    flex-direction:column;
+}
+#cards{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: auto;
+    margin: 90px 0px;
+    flex-wrap: wrap;
+}
+.card{
+    background-color: white;
+    border: 1px solid white;
+    min-height: 14em;
+    width: 25em;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(1 1 1 / 15%);
+    border-radius: 10px;
+    margin: 20px;
+    transition: 0.7s ease;
+    }
+.card:hover{
+    transform: scale(1.1);
+}
+.card:hover .card-img{
+    opacity: 0.8;
+}
+
+.card-img img{
+    width: 100%;
+}
+
+.details{
+    padding: 1em;   
+}
+
+/*end projects*/
+/*start certificate*/
+.certificate {
+    width: 40%;
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    margin-bottom: 35px;
+    margin-left: 0p;
+  }
+.date {
+    text-align: center;
+    padding: 10px 20px;
+  }
+  .certificates{
+    display:flex;
+    align-items: center;
+   width: 80%;
+   margin: auto;
+   justify-content: space-between;
+  }
+  #certificates h1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    color: #112D4E;
+    margin-bottom: 80px;
+}
+/*end csrtification*/
+/*start footer*/
+footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: #112D4E;
+    color: white;
+    padding: 50px 120px;
+}
+.icons a{
+    text-decoration: none;
+}
+.icons a:hover{
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+@media(max-width:1024px){
+   footer{
+    padding: 20px;
+   } 
+}
+/*end footer*/
